@@ -25,3 +25,4 @@ Visitors can create an account with a name, email, and password, or sign in with
 Use **Try Demo** on the landing or login page to open the existing interview setup without creating an account. Demo users can exercise the same interview flow and service integrations as account users.
 
 The default SQLite file is suitable for local development. For a deployed instance, point `AUTH_DB_PATH` at persistent storage (for example, a mounted Render disk); an ephemeral filesystem will lose account records when the instance is replaced.
+**Live Demo:** https://ai-interviewer-by-sharks.streamlit.app
